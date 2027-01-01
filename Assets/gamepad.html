@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent;font-family:Segoe UI,Arial,sans-serif;color:#fdf0db}
+body.preview{background-color:#191c22;background-image:conic-gradient(#20242b 25%,transparent 0 50%,#20242b 0 75%,transparent 0);background-size:24px 24px}
+.gamepad{position:absolute;inset:0;transition:opacity .2s}.gamepad svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.shell{fill:url(#metal);stroke:var(--accent);stroke-width:6;stroke-linejoin:round}.seam{display:none}
+.button .face,.stick .face{fill:#12151c;stroke:#b5a18b;stroke-width:4}
+.button.active .face,.stick.active .face{fill:var(--accent);stroke:#ffe2a0;filter:url(#warm)}
+text{fill:#fff7e9;font-size:22px;font-weight:900;text-anchor:middle;dominant-baseline:middle;pointer-events:none}.button.active text{fill:#1b1210}
+.button[data-bit="4096"] text,.button[data-bit="8192"] text,.button[data-bit="16384"] text,.button[data-bit="32768"] text{font-size:34px}
+#triggers text,.button[data-bit="256"] text,.button[data-bit="512"] text{font-size:26px}
+.socket{fill:#101219;stroke:#e6a861;stroke-width:5}.stick .face{fill:#767b85;stroke:#fff1d7;stroke-width:4}.stick circle:not(.face){display:none}
+.trigger-shell{fill:#13171e;stroke:#ae8a61;stroke-width:4}.trigger-fill{fill:var(--accent)}
+.flame{fill:var(--accent);filter:url(#warm);animation:flicker 1.6s ease-in-out infinite alternate;transform-origin:400px 145px}
+#status{position:absolute;bottom:9px;width:100%;text-align:center;font-size:12px;letter-spacing:.02em;color:#b9b2aa}
+.offline{opacity:.3}.hidden{opacity:0}.caption{display:none}
+@keyframes flicker{from{opacity:.72;transform:scale(.94,1)}to{opacity:1;transform:scale(1.04,.97)}}
+</style></head><body><main class="gamepad" id="pad">
+<svg viewBox="80 32 640 420" role="img" aria-label="Огненный геймпад с нажатиями — компактный чёткий вид">
+<defs>
+ <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#555864"/><stop offset=".42" stop-color="#363a46"/><stop offset="1" stop-color="#242833"/></linearGradient>
+ <radialGradient id="stick"><stop stop-color="#4f4e55"/><stop offset=".8" stop-color="#29282f"/><stop offset="1" stop-color="#181a20"/></radialGradient>
+ <filter id="warm" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="1.2" result="blur"/><feFlood flood-color="#ff6a13" flood-opacity=".35"/><feComposite in2="blur" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <clipPath id="ltClip"><rect x="172" y="49" width="115" height="32" rx="12"/></clipPath>
+ <clipPath id="rtClip"><rect x="513" y="49" width="115" height="32" rx="12"/></clipPath>
+</defs>
+<g id="triggers"><rect class="trigger-shell" x="172" y="49" width="115" height="32" rx="12"/><rect class="trigger-fill" id="lt" x="172" y="49" width="0" height="32" clip-path="url(#ltClip)"/><text x="230" y="65" font-size="13">LT</text>
+<rect class="trigger-shell" x="513" y="49" width="115" height="32" rx="12"/><rect class="trigger-fill" id="rt" x="513" y="49" width="0" height="32" clip-path="url(#rtClip)"/><text x="570" y="65" font-size="13">RT</text></g>
+<g class="button" data-bit="256"><rect class="face" x="157" y="92" width="147" height="32" rx="14"/><text x="230" y="108" font-size="13">LB</text></g>
+<g class="button" data-bit="512"><rect class="face" x="496" y="92" width="147" height="32" rx="14"/><text x="570" y="108" font-size="13">RB</text></g>
+<path class="shell" d="M212 130 Q170 128 150 169 C126 217 95 326 97 381 Q99 430 133 437 Q158 442 181 416 L243 345 Q262 326 285 328 L515 328 Q538 326 557 345 L619 416 Q642 442 667 437 Q701 430 703 381 C705 326 674 217 650 169 Q630 128 588 130 Q525 141 481 143 L319 143 Q275 141 212 130Z"/>
+<path class="seam" d="M162 188 Q125 290 118 376 Q117 408 138 413 M638 188 Q675 290 682 376 Q683 408 662 413 M264 313 Q400 298 536 313"/>
+<path class="flame" d="M400 161 C369 145 387 124 399 111 C395 130 417 128 413 146 C425 139 421 158 400 161Z"/>
+<text class="caption" x="400" y="179">TIM / FIRE</text>
+<circle class="socket" cx="229" cy="210" r="47"/><g class="stick" id="leftStick" data-bit="64"><circle class="face" r="34"/><circle fill="none" stroke="#ffffff" stroke-opacity=".07" r="25"/></g>
+<circle class="socket" cx="467" cy="289" r="45"/><g class="stick" id="rightStick" data-bit="128"><circle class="face" r="33"/><circle fill="none" stroke="#ffffff" stroke-opacity=".07" r="24"/></g>
+<g transform="translate(313 282)">
+ <circle fill="#14161b" stroke="#594735" stroke-width="2" r="48"/>
+ <g class="button" data-bit="1"><path class="face" d="M-13-13V-37H13V-13L0-3Z"/></g>
+ <g class="button" data-bit="2"><path class="face" d="M-13 13V37H13V13L0 3Z"/></g>
+ <g class="button" data-bit="4"><path class="face" d="M-13-13H-37V13H-13L-3 0Z"/></g>
+ <g class="button" data-bit="8"><path class="face" d="M13-13H37V13H13L3 0Z"/></g>
+</g>
+<g class="button" data-bit="4096"><circle class="face" cx="571" cy="249" r="24"/><text x="571" y="249">A</text></g>
+<g class="button" data-bit="8192"><circle class="face" cx="610" cy="210" r="24"/><text x="610" y="210">B</text></g>
+<g class="button" data-bit="16384"><circle class="face" cx="532" cy="210" r="24"/><text x="532" y="210">X</text></g>
+<g class="button" data-bit="32768"><circle class="face" cx="571" cy="171" r="24"/><text x="571" y="171">Y</text></g>
+<g class="button" data-bit="32"><circle class="face" cx="350" cy="218" r="15"/><text x="350" y="218" font-size="13">⧉</text></g>
+<g class="button" data-bit="16"><circle class="face" cx="450" cy="218" r="15"/><text x="450" y="218" font-size="13">☰</text></g>
+<path fill="none" stroke="var(--accent)" opacity=".85" d="M190 358L142 410M610 358L658 410" stroke-width="5"/>
+</svg></main><div id="status"></div>
+<script>
+const config=__CONFIG__;
+document.documentElement.style.setProperty('--accent',config.accent);
+document.body.classList.toggle('preview',config.preview);
+const pad=document.getElementById('pad'),status=document.getElementById('status');
+let demo=false,lastGood=0,lastState={connected:false},streamConnected=false,transportAgeMs=0;
+const masks=[4096,8192,16384,32768,256,512,1,2,4,8,16,32,64,128];
+function stick(x,y){x=Number(x)||0;y=Number(y)||0;const m=Math.hypot(x,y);if(m<=config.deadzone)return[0,0];const limit=Math.max(1,m);return[x/limit,y/limit]}
+function applyState(s){
+ lastState=s;
+ const connected=!!s.connected;
+ pad.classList.toggle('offline',!connected);pad.classList.toggle('hidden',!connected&&!config.preview&&config.hideDisconnected);
+ document.querySelectorAll('[data-bit]').forEach(el=>el.classList.toggle('active',connected&&!!(s.buttons&Number(el.dataset.bit))));
+ let [lx,ly]=connected?stick(s.lx,s.ly):[0,0], [rx,ry]=connected?stick(s.rx,s.ry):[0,0];
+ document.getElementById('leftStick').setAttribute('transform',`translate(${229+lx*14} ${210-ly*14})`);
+ document.getElementById('rightStick').setAttribute('transform',`translate(${467+rx*14} ${289-ry*14})`);
+ document.getElementById('lt').setAttribute('width',connected?Math.max(0,Math.min(1,s.lt||0))*115:0);
+ document.getElementById('rt').setAttribute('width',connected?Math.max(0,Math.min(1,s.rt||0))*115:0);
+ if(config.preview)status.textContent=demo?'ПРИМЕР · только в предпросмотре':connected?`Xbox · контроллер ${s.player+1} · нажатия в реальном времени`:'Подключите Xbox / XInput-совместимый геймпад';
+}
+const stream=new EventSource('/gamepad/events?player='+config.player);
+stream.onmessage=e=>{try{const message=JSON.parse(e.data);streamConnected=true;lastGood=Date.now();transportAgeMs=Math.max(0,lastGood-message.sampledAt);if(!demo)applyState(message.state)}catch{streamConnected=false}};
+stream.onerror=()=>{streamConnected=false};
+async function poll(){
+ if(!streamConnected&&!demo){try{const r=await fetch('/gamepad/state?player='+config.player,{cache:'no-store',signal:AbortSignal.timeout(1000)});if(!r.ok)throw Error();const s=await r.json();if(!demo&&!streamConnected){lastGood=Date.now();applyState(s)}}catch{if(!demo&&!streamConnected)applyState({connected:false})}}
+ setTimeout(poll,streamConnected?250:16);
+}
+addEventListener('pagehide',()=>stream.close());
+window.showDemo=()=>{if(config.preview)demo=true};
+window.stopDemo=()=>{demo=false;applyState({connected:false})};
+function animate(t){if(demo){const a=t/650;applyState({connected:true,player:0,buttons:masks[Math.floor(t/480)%masks.length],lx:Math.cos(a)*.85,ly:Math.sin(a)*.85,rx:Math.sin(a/2)*.6,ry:Math.cos(a/2)*.6,lt:(Math.sin(a)+1)/2,rt:(Math.cos(a)+1)/2})}else if(lastGood&&Date.now()-lastGood>1500)applyState({connected:false});requestAnimationFrame(animate)}
+applyState({connected:false});poll();requestAnimationFrame(animate);
+</script></body></html>

@@ -1,0 +1,37 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent;font-family:Segoe UI,Arial,sans-serif}
+body.preview{background-color:#191c22;background-image:conic-gradient(#20242b 25%,transparent 0 50%,#20242b 0 75%,transparent 0);background-size:24px 24px}
+.pedals{position:absolute;inset:0;transition:opacity .2s}.pedals svg{position:absolute;inset:0;width:100%;height:100%}.offline{opacity:.3}.hidden{opacity:0}
+.plate{fill:url(#steel);stroke:var(--accent);stroke-width:2}.pedal-face{fill:url(#metal);stroke:#8d6844;stroke-width:2}.pressed .pedal-face{stroke:#ffd793;filter:url(#fire)}
+.rib{fill:none;stroke:#8e8274;stroke-opacity:.35;stroke-width:5;stroke-linecap:round}.fill{fill:var(--accent);filter:url(#fire)}
+text{fill:#f4e0c2;font-size:15px;font-weight:700;text-anchor:middle;dominant-baseline:middle}.value{font-size:23px;fill:#ffbf71;font-variant-numeric:tabular-nums}.label{letter-spacing:1px;font-size:12px}
+#status{position:absolute;bottom:10px;width:100%;text-align:center;color:#b9b2aa;font-size:12px}
+</style></head><body><main class="pedals" id="pedals"><svg viewBox="0 0 600 440" aria-label="Нажатия педалей">
+<defs><linearGradient id="metal" x2=".4" y2="1"><stop stop-color="#5d5b60"/><stop offset=".4" stop-color="#34333a"/><stop offset="1" stop-color="#1a1a20"/></linearGradient><linearGradient id="steel" x2="0" y2="1"><stop stop-color="#333039"/><stop offset="1" stop-color="#111218"/></linearGradient><filter id="fire" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="b"/><feFlood flood-color="#ff7a12" flood-opacity=".65"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path class="plate" d="M87 293 Q300 266 513 293 L539 350 Q540 374 517 377 H83 Q60 374 61 350Z"/>
+<path stroke="var(--accent)" opacity=".45" fill="none" d="M82 353H518"/>
+<g id="left"><path fill="#100f14" stroke="#544232" stroke-width="3" d="M149 300L164 185H218L239 300Z"/>
+<g id="leftFace"><path class="pedal-face" d="M164 78 Q196 68 228 78 L246 239 Q250 266 225 271 H167 Q144 266 146 241Z"/><path class="rib" d="M175 104H219 M172 130H222 M169 156H225 M167 182H229 M164 208H232 M162 234H234"/></g>
+<rect fill="#0c0d10" x="265" y="91" width="8" height="173" rx="4"/><rect class="fill" id="leftFill" x="265" y="264" width="8" height="0" rx="4"/>
+<text class="value" id="leftValue" x="194" y="317">0%</text><text class="label" id="leftLabel" x="194" y="342"></text></g>
+<g id="right"><path fill="#100f14" stroke="#544232" stroke-width="3" d="M361 300L382 185H436L451 300Z"/>
+<g id="rightFace"><path class="pedal-face" d="M372 78 Q404 68 436 78 L454 239 Q458 266 433 271 H375 Q352 266 354 241Z"/><path class="rib" d="M383 104H427 M380 130H430 M377 156H433 M375 182H437 M372 208H440 M370 234H442"/></g>
+<rect fill="#0c0d10" x="327" y="91" width="8" height="173" rx="4"/><rect class="fill" id="rightFill" x="327" y="264" width="8" height="0" rx="4"/>
+<text class="value" id="rightValue" x="406" y="317">0%</text><text class="label" id="rightLabel" x="406" y="342"></text></g>
+</svg></main><div id="status"></div><script>
+const config=__CONFIG__;document.documentElement.style.setProperty('--accent',config.accent);document.body.classList.toggle('preview',config.preview);
+document.getElementById('leftLabel').textContent=config.leftLabel;document.getElementById('rightLabel').textContent=config.rightLabel;
+for(const id of ['leftLabel','rightLabel']){const el=document.getElementById(id);if(el.getComputedTextLength()>155)el.style.fontSize=(12*155/el.getComputedTextLength())+'px';}
+const pad=document.getElementById('pedals'),status=document.getElementById('status');let demo=false,lastGood=0,streamConnected=false;
+function applyState(s){const connected=!!s.connected;pad.classList.toggle('offline',!connected);pad.classList.toggle('hidden',!connected&&!config.preview&&config.hideDisconnected);
+for(const side of ['left','right']){const value=connected?Math.max(0,Math.min(1,s[side]||0)):0;document.getElementById(side).classList.toggle('pressed',value>.03);document.getElementById(side+'Face').setAttribute('transform',`translate(0 ${value*35}) translate(0 270) scale(1 ${1-value*.18}) translate(0 -270)`);document.getElementById(side+'Value').textContent=Math.round(value*100)+'%';document.getElementById(side+'Fill').setAttribute('y',264-value*173);document.getElementById(side+'Fill').setAttribute('height',value*173)}
+if(config.preview)status.textContent=demo?'ПРИМЕР · только в предпросмотре':connected?'Педали · устройство '+s.device+' · общая ось '+['X','Y','Z','R','U','V'][config.axis]:'Педали не найдены — выберите устройство во вкладке «Ввод»';}
+const stream=new EventSource(`/pedals/events?device=${config.device}&axis=${config.axis}&swap=${config.swap}&deadzone=${config.deadzone}`);
+stream.onmessage=e=>{try{const state=JSON.parse(e.data);streamConnected=true;lastGood=Date.now();if(!demo)applyState(state)}catch{streamConnected=false}};
+stream.onerror=()=>{streamConnected=false};
+async function poll(){if(!streamConnected&&!demo){try{const r=await fetch(`/pedals/state?device=${config.device}&axis=${config.axis}&swap=${config.swap}&deadzone=${config.deadzone}`,{cache:'no-store',signal:AbortSignal.timeout(1000)});if(!r.ok)throw Error();const s=await r.json();if(!demo&&!streamConnected){lastGood=Date.now();applyState(s)}}catch{if(!demo&&!streamConnected)applyState({connected:false})}}setTimeout(poll,streamConnected?250:50)}
+addEventListener('pagehide',()=>stream.close());
+window.showDemo=()=>{if(config.preview)demo=true};window.stopDemo=()=>{demo=false;applyState({connected:false})};
+function animate(t){if(demo)applyState({connected:true,left:Math.max(0,Math.sin(t/750)),right:Math.max(0,-Math.sin(t/750))});else if(lastGood&&Date.now()-lastGood>1500)applyState({connected:false});requestAnimationFrame(animate)}
+applyState({connected:false});poll();requestAnimationFrame(animate);
+</script></body></html>

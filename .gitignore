@@ -1,0 +1,74 @@
+# Build output
+native/camera/build/
+bin/
+obj/
+artifacts/
+publish*/
+release*/
+installer-output/
+installer-test/
+
+# Local runtime state and caches
+data/
+preview-data/
+local-subtitles/
+my-phrases/
+models-cache/
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+*.wav
+*.onnx
+*.bin
+*.jsonl
+*.zip
+*.bundle
+*.sqlite*
+*.db
+*.dmp
+*.WebView2/
+*.publishsettings
+**/data/preview-cache/
+*.log
+*.tmp
+*.bak
+*.user
+*.suo
+.vs/
+.idea/
+
+# Local verification output
+check*/
+test*/
+*-check-data/
+*-check-output/
+.*check*/
+clean-profile*/
+focused-checks/
+grouped-*/
+lifecycle-check*/
+music-*-diagnostic/
+music-*-fix/
+music-recovery-check/
+portable-*/
+roulette-check*/
+roulette-obs-refresh-check/
+single-check*/
+
+# Machine-specific diagnostics and deployment helpers
+/Deploy-Live.ps1
+/obs-*.ps1
+/obs-*.png
+/wiki-*.lua
+/*.png
+/*.zip
+
+# Third-party installer bootstrapper is downloaded separately
+/installer/MicrosoftEdgeWebview2Setup.exe
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini

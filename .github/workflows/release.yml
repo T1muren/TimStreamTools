@@ -1,0 +1,46 @@
+name: Publish GitHub release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Restore
+        run: dotnet restore TimStreamTools.csproj -r win-x64
+
+      - name: Publish portable win-x64
+        run: ./installer/Build-PublicInstaller.ps1 -PayloadDirectory "$PWD/artifacts/Tim-Stream-Tools"
+
+      - name: Create ZIP and checksums
+        shell: pwsh
+        run: |
+          Compress-Archive -Path artifacts/Tim-Stream-Tools/* -DestinationPath artifacts/Tim-Stream-Tools-win-x64.zip
+          $hash = (Get-FileHash artifacts/Tim-Stream-Tools-win-x64.zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  Tim-Stream-Tools-win-x64.zip" | Set-Content artifacts/SHA256SUMS.txt -Encoding utf8
+
+      - name: Create GitHub release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          gh release create "$env:GITHUB_REF_NAME"
+          artifacts/Tim-Stream-Tools-win-x64.zip
+          artifacts/SHA256SUMS.txt
+          --title "Tim Stream Tools $env:GITHUB_REF_NAME"
+          --generate-notes

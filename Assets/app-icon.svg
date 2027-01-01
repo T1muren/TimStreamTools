@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="30" y="30" width="452" height="452" rx="126" fill="#2b1d17" stroke="#965126" stroke-width="10"/>
+  <path d="M256 102 362 208 256 314 150 208Z" fill="#ff7426"/>
+  <path d="M256 142 322 208 256 274 190 208Z" fill="#2b1d17"/>
+  <path d="M256 170 294 208 256 246 218 208Z" fill="#ff9a4b"/>
+  <text x="256" y="407" text-anchor="middle" fill="#ffd2a8" font-family="Segoe UI,Arial,sans-serif" font-size="88" font-weight="800" letter-spacing="5">TST</text>
+</svg>

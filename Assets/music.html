@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; background: transparent; }
+    body { font-family: "Segoe UI", Arial, sans-serif; }
+    .player {
+      --music-glow: var(--inner-glow, __GLOW_COLOR__);
+      position: absolute;
+      inset: 18px;
+      display: grid;
+      grid-template-columns: 286px 1fr;
+      gap: 30px;
+      align-items: center;
+      padding: 18px 38px 18px 18px;
+      opacity: 0;
+      transform: none;
+    }
+    .player.visible { opacity: 1; transform: none; animation-duration:.65s; animation-timing-function:cubic-bezier(.2,.8,.2,1); animation-fill-mode:both; }
+    .player.visible[data-appearance="left"] {animation-name:music-left}
+    .player.visible[data-appearance="right"] {animation-name:music-right}
+    .player.visible[data-appearance="top"] {animation-name:music-top}
+    .player.visible[data-appearance="bottom"] {animation-name:music-bottom}
+    .player.visible[data-appearance="fade"] {animation-name:music-fade}
+    .player.visible[data-appearance="flash"] {animation-name:music-flash;animation-duration:.7s}
+    .player.visible[data-appearance="none"] {animation:none}
+    @keyframes music-left {from{opacity:0;transform:translateX(-100%)}to{opacity:1;transform:none}}
+    @keyframes music-right {from{opacity:0;transform:translateX(100%)}to{opacity:1;transform:none}}
+    @keyframes music-top {from{opacity:0;transform:translateY(-110%)}to{opacity:1;transform:none}}
+    @keyframes music-bottom {from{opacity:0;transform:translateY(110%)}to{opacity:1;transform:none}}
+    @keyframes music-fade {from{opacity:0}to{opacity:1}}
+    @keyframes music-flash {0%{opacity:0;filter:brightness(1);transform:scale(.94)}30%{opacity:1;filter:brightness(2.2);transform:scale(1.015)}100%{opacity:1;filter:brightness(1);transform:none}}
+    .panel {
+      position: absolute;
+      inset: 36px 16px 36px 138px;
+      z-index: -1;
+      border: 1px solid var(--music-glow);
+      border-radius: 26px;
+      background: linear-gradient(105deg, rgba(8,8,11,.92), rgba(14,13,14,.88) 63%, rgba(9,7,8,.76));
+      box-shadow: 0 0 18px color-mix(in srgb, var(--music-glow) 82%, transparent), inset 0 0 34px rgba(255,255,255,.06);
+      transition: border-color .35s ease, box-shadow .35s ease;
+      overflow: hidden;
+    }
+    .panel::before {
+      content: "";
+      position: absolute;
+      inset: auto -12% -18% 8%;
+      height: 82%;
+      pointer-events: none;
+      background: radial-gradient(ellipse at 60% 92%, color-mix(in srgb, var(--music-glow) 53%, transparent), transparent 68%);
+      animation: ember 2.8s ease-in-out infinite alternate;
+    }
+    .cover-wrap {
+      position: relative;
+      width: 286px;
+      height: 286px;
+      border-radius: 20px;
+      padding: 4px;
+      background: linear-gradient(145deg, #ffe2a6, #ff5a00 38%, #7d1000 72%, #ffb13b);
+      box-shadow: 0 0 24px color-mix(in srgb,var(--music-glow) 68%,transparent), 0 16px 34px rgba(0,0,0,.55);
+      transition: box-shadow .35s ease;
+      overflow: hidden;
+    }
+    .cover-wrap::after {
+      content: "";
+      position: absolute;
+      inset: -50%;
+      background: linear-gradient(105deg, transparent 39%, rgba(255,255,255,.34) 49%, transparent 59%);
+      transform: translateX(-45%);
+      animation: shine 5s ease-in-out infinite;
+    }
+    .cover { width: 100%; height: 100%; object-fit: cover; border-radius: 16px; display: block; background: #171217; }
+    .info { min-width: 0; padding: 6px 0 2px; text-shadow: 0 2px 6px #000; }
+    .brand { margin-bottom: 9px; color: #ff9b36; font-size: 22px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+    .title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #fff8ed; font-size: 52px; line-height: 1.08; font-weight: 800; }
+    .artist { margin-top: 9px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #d7c8bf; font-size: 32px; font-weight: 550; }
+    .progress { position: relative; height: 10px; margin-top: 31px; border-radius: 99px; background: rgba(255,255,255,.18); box-shadow: inset 0 1px 3px #000; overflow: hidden; }
+    .bar { width: 0%; height: 100%; border-radius: inherit; background: linear-gradient(90deg,#ff3b00,#ff8a18 65%,#ffd57a); box-shadow: 0 0 12px #ff5c00; transition: width .25s linear; }
+    .times { display: flex; justify-content: space-between; margin-top: 10px; color: rgba(255,245,233,.9); font-size: 21px; font-variant-numeric: tabular-nums; }
+    .player[data-layout="vertical"] {inset:12px;display:grid;grid-template-columns:1fr;grid-template-rows:370px 1fr;gap:12px;padding:22px 30px 24px;text-align:center;}
+    .player[data-layout="vertical"] .panel {inset:10px;border-radius:28px;}
+    .player[data-layout="vertical"] .cover-wrap {width:350px;height:350px;justify-self:center;}
+    .player[data-layout="vertical"] .info {padding:0 16px;align-self:start;}
+    .player[data-layout="vertical"] .brand {font-size:18px;margin-bottom:7px;}
+    .player[data-layout="vertical"] .title {font-size:41px;}
+    .player[data-layout="vertical"] .artist {font-size:27px;margin-top:6px;}
+    .player[data-layout="vertical"] .progress {height:12px;margin-top:20px;}
+    .player[data-layout="vertical"] .times {font-size:19px;margin-top:8px;}
+    @keyframes shine { 0%,72% { transform: translateX(-55%) rotate(8deg); } 100% { transform: translateX(55%) rotate(8deg); } }
+    @keyframes ember { from { transform: translate(-2%,2%) scale(.95); opacity: .55; } to { transform: translate(3%,-3%) scale(1.08); opacity: 1; } }
+
+    #canvas {position:absolute;left:50%;top:50%;width:1400px;height:360px;transform-origin:center;}
+    #empty {position:absolute;left:20px;right:20px;bottom:0;text-align:center;color:#a7a9b2;font-size:12px}
+    .cover-wrap {background:linear-gradient(145deg,#fff,var(--music-glow) 38%,#101413 72%,var(--music-glow));}
+    .cover-wrap::before {content:'♫';position:absolute;inset:0;display:grid;place-items:center;font-size:110px;color:#ffdaaf;background:#271811;}
+    .cover {position:relative;}
+    .brand {color:var(--accent);}
+    .bar {background:linear-gradient(90deg,var(--bar-start),var(--bar-end));box-shadow:0 0 12px var(--bar-start);}
+    .progress {background:var(--bar-bg);}
+    .player.has-cover-tint .bar {
+      background:linear-gradient(90deg,color-mix(in srgb,var(--inner-glow) 86%,#10141b),color-mix(in srgb,var(--inner-glow) 60%,#fff));
+      box-shadow:0 0 12px color-mix(in srgb,var(--inner-glow) 75%,transparent);
+    }
+    .player.has-cover-tint .progress {
+      background:color-mix(in srgb,var(--inner-glow) 27%,#171921);
+    }
+    .times {color:var(--time-color);}
+    __PREVIEW_CSS__
+  </style>
+</head>
+<body>
+  <div id="canvas"><main id="player" class="player" data-appearance="__APPEARANCE__" data-layout="__LAYOUT__">
+    <div class="panel"></div>
+    <div class="cover-wrap"><img id="cover" class="cover" alt=""></div>
+    <section class="info">
+      <div class="brand">Сейчас играет</div>
+      <div id="title" class="title">Музыка</div>
+      <div id="artist" class="artist"></div>
+      <div class="progress"><div id="bar" class="bar"></div></div>
+      <div class="times"><span id="current">0:00</span><span id="duration">0:00</span></div>
+    </section>
+  </main></div><div id="empty"></div>
+  <script>
+    const PREVIEW = __PREVIEW__;
+    const BRAND = __BRAND_JSON__;
+    const PROVIDER = __PROVIDER_JSON__;
+    const SERVICE = __SERVICE_JSON__;
+    const LAYOUT = '__LAYOUT__';
+    const GLOW_FROM_COVER = __GLOW_FROM_COVER__;
+    const ui = Object.fromEntries(['player','cover','title','artist','bar','current','duration'].map(id => [id, document.getElementById(id)]));
+    let glowRequest = 0;
+    function coverTint(pixels) {
+      const bins = new Map();
+      for(let i=0;i<pixels.length;i+=4) {
+        const r=pixels[i],g=pixels[i+1],b=pixels[i+2],hi=Math.max(r,g,b),lo=Math.min(r,g,b);
+        if(pixels[i+3]<200 || hi<26 || lo>225 || hi-lo<18) continue;
+        // Group nearby hues before averaging, so highlights don't wash out the tint.
+        const d=hi-lo, hue=hi===r?(g-b)/d:hi===g?2+(b-r)/d:4+(r-g)/d;
+        const key=Math.round(hue*2+12)%12;
+        const weight=(d/hi)*Math.sqrt(hi/255);
+        const bin=bins.get(key)||[0,0,0,0];
+        bin[0]+=weight;bin[1]+=r*weight;bin[2]+=g*weight;bin[3]+=b*weight;
+        bins.set(key,bin);
+      }
+      const best=[...bins.values()].reduce((a,b)=>!a||b[0]>a[0]?b:a,null);
+      if(!best) return null;
+      const rgb=best.slice(1).map(n=>n/best[0]);
+      const scale=Math.max(1,150/Math.max(...rgb));
+      return 'rgb('+rgb.map(n=>Math.min(255,Math.round(n*scale))).join(',')+')';
+    }
+    async function updateCoverTint(hasCover) {
+      const id=++glowRequest;
+      ui.player.style.removeProperty('--inner-glow');
+      ui.player.classList.remove('has-cover-tint');
+      if(!GLOW_FROM_COVER || !hasCover) return;
+      try {
+        await ui.cover.decode();
+        if(id!==glowRequest) return;
+        const canvas=document.createElement('canvas');
+        canvas.width=canvas.height=32;
+        const context=canvas.getContext('2d',{willReadFrequently:true});
+        context.drawImage(ui.cover,0,0,32,32);
+        const color=coverTint(context.getImageData(0,0,32,32).data);
+        if(color) {
+          ui.player.style.setProperty('--inner-glow',color);
+          ui.player.classList.add('has-cover-tint');
+        }
+      } catch (_) { /* Keep the chosen fallback color. */ }
+    }
+    function replayAppearance() {
+      if(!track) return;
+      ui.player.classList.remove('visible');
+      void ui.player.offsetWidth;
+      ui.player.classList.add('visible');
+    }
+    let track = null;
+    let lastAvailableAt = 0;
+    const trackKey = data => JSON.stringify([data.title || '', data.artist || data.album || '']);
+    const setText = (element, text) => { if (element.textContent !== text) element.textContent = text; };
+    const formatTime = seconds => {
+      const value = Math.max(0, Math.floor(Number(seconds) || 0));
+      return `${Math.floor(value / 60)}:${String(value % 60).padStart(2, '0')}`;
+    };
+    function renderProgress() {
+      if (!track || window.tstSourceVisible === false) return;
+      const elapsed = track.status === 'Playing' ? (Date.now() - track.receivedAt) / 1000 : 0;
+      const position = Math.min(track.duration || 0, (track.position || 0) + elapsed);
+      ui.bar.style.width = track.duration > 0 ? `${Math.min(100, position / track.duration * 100)}%` : '0%';
+      setText(ui.current, formatTime(position));
+      setText(ui.duration, formatTime(track.duration));
+    }
+    function applyData(data) {
+      try {
+        if (!data.available) {
+          // A single failed poll must not hide/show and replay the same song.
+          if (track && Date.now() - lastAvailableAt < 2000) return;
+          track = null;
+          ui.player.classList.remove('visible');
+          return;
+        }
+        lastAvailableAt = Date.now();
+        const newTrack = track && trackKey(track) !== trackKey(data);
+        const changed = !track || track.coverVersion !== data.coverVersion;
+        setText(document.querySelector('.brand'), data.status==='Paused'?'ПАУЗА':data.status==='Stopped'?'ОСТАНОВЛЕНО':BRAND);
+        track = { ...data, receivedAt: Date.now() };
+        setText(ui.title, data.title || 'Без названия');
+        setText(ui.artist, data.artist || data.album || SERVICE);
+        if (changed) {
+          ui.cover.style.visibility=data.coverVersion?'visible':'hidden';
+          if(data.coverVersion) ui.cover.src = '/music/cover?provider='+encodeURIComponent(PROVIDER)+'&v='+encodeURIComponent(data.coverVersion);
+          else ui.cover.removeAttribute('src');
+          updateCoverTint(!!data.coverVersion);
+        }
+        if (newTrack) replayAppearance();
+        else ui.player.classList.add('visible');
+        renderProgress();
+      } catch (_) {
+        // Keep the last rendered song on a malformed sample.
+      }
+    }
+    let demo = false;
+    let refreshing = false;
+    async function refresh() {
+      if(demo || refreshing || window.tstSourceVisible === false) return;
+      refreshing = true;
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 2000);
+      try {
+        const response = await fetch('/music/state?provider='+encodeURIComponent(PROVIDER), {cache:'no-store',signal:controller.signal});
+        if(!response.ok) throw new Error('state');
+        const data = await response.json();
+        if(demo) return;
+        applyData(data);
+        document.getElementById('empty').textContent = PREVIEW && !data.available
+          ? (data.error ? 'Нет связи с '+SERVICE+'. Подробности справа.' : 'Включите трек в приложении '+SERVICE) : '';
+      } catch (_) {
+        if(demo) return;
+        applyData({available:false});
+        document.getElementById('empty').textContent = PREVIEW ? 'Студия недоступна' : '';
+      } finally {
+        clearTimeout(timeout);
+        refreshing = false;
+      }
+    }
+    window.showDemo = () => {
+      demo=true;
+      applyData({available:true,title:'Ваш любимый трек',artist:SERVICE,status:'Playing',position:72,duration:215,coverVersion:''});
+      document.getElementById('empty').textContent=PREVIEW?'ПРИМЕР · только в предпросмотре':'';
+      replayAppearance();
+    };
+    window.previewAppearance = () => {
+      if(!PREVIEW) return false;
+      if(!track) window.showDemo(); else replayAppearance();
+      return demo;
+    };
+    window.addEventListener('tstvisibilitychange', event => { if(event.detail.visible) refresh(); });
+    function resize() {
+      const width=LAYOUT==='vertical'?560:1400, height=LAYOUT==='vertical'?680:360;
+      const scale=Math.min(innerWidth/width,innerHeight/height)*(PREVIEW?.92:1);
+      const canvas=document.getElementById('canvas');canvas.style.width=width+'px';canvas.style.height=height+'px';
+      canvas.style.transform='translate(-50%,-50%) scale('+scale+')';
+    }
+    window.addEventListener('resize',resize); resize();
+    setInterval(renderProgress, 250);
+    setInterval(refresh, 200);
+    refresh();
+  </script>
+</body>
+</html>

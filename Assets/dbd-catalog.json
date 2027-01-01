@@ -1,0 +1,1724 @@
+{
+  "version": "wiki-2026-09-19",
+  "updatedAt": "2026-09-19T19:39:43.6919674+03:00",
+  "killers": [
+    {
+      "name": "Охотник",
+      "iconFile": "K01 TheTrapper Portrait.png"
+    },
+    {
+      "name": "Призрак",
+      "iconFile": "K02 TheWraith Portrait.png"
+    },
+    {
+      "name": "Деревенщина",
+      "iconFile": "K03 TheHillbilly Portrait.png"
+    },
+    {
+      "name": "Медсестра",
+      "iconFile": "K04 TheNurse Portrait.png"
+    },
+    {
+      "name": "Тень",
+      "iconFile": "K05 TheShape Portrait.png"
+    },
+    {
+      "name": "Ведьма",
+      "iconFile": "K06 TheHag Portrait.png"
+    },
+    {
+      "name": "Доктор",
+      "iconFile": "K07 TheDoctor Portrait.png"
+    },
+    {
+      "name": "Охотница",
+      "iconFile": "K08 TheHuntress Portrait.png"
+    },
+    {
+      "name": "Каннибал",
+      "iconFile": "K09 TheCannibal Portrait.png"
+    },
+    {
+      "name": "Кошмар",
+      "iconFile": "K10 TheNightmare Portrait.png"
+    },
+    {
+      "name": "Свинья",
+      "iconFile": "K11 ThePig Portrait.png"
+    },
+    {
+      "name": "Клоун",
+      "iconFile": "K12 TheClown Portrait.png"
+    },
+    {
+      "name": "Дух",
+      "iconFile": "K13 TheSpirit Portrait.png"
+    },
+    {
+      "name": "Легион",
+      "iconFile": "K14 TheLegion Portrait.png"
+    },
+    {
+      "name": "Чума",
+      "iconFile": "K15 ThePlague Portrait.png"
+    },
+    {
+      "name": "Гоуст Фейс",
+      "iconFile": "K16 TheGhostFace Portrait.png"
+    },
+    {
+      "name": "Демогоргон",
+      "iconFile": "K17 TheDemogorgon Portrait.png"
+    },
+    {
+      "name": "Они",
+      "iconFile": "K18 TheOni Portrait.png"
+    },
+    {
+      "name": "Стрелок",
+      "iconFile": "K19 TheDeathslinger Portrait.png"
+    },
+    {
+      "name": "Палач",
+      "iconFile": "K20 TheExecutioner Portrait.png"
+    },
+    {
+      "name": "Мор",
+      "iconFile": "K21 TheBlight Portrait.png"
+    },
+    {
+      "name": "Близнецы",
+      "iconFile": "K22 TheTwins Portrait.png"
+    },
+    {
+      "name": "Трюкач",
+      "iconFile": "K23 TheTrickster Portrait.png"
+    },
+    {
+      "name": "Немезис",
+      "iconFile": "K24 TheNemesis Portrait.png"
+    },
+    {
+      "name": "Сенобит",
+      "iconFile": "K25 TheCenobite Portrait.png"
+    },
+    {
+      "name": "Художница",
+      "iconFile": "K26 TheArtist Portrait.png"
+    },
+    {
+      "name": "Онрё",
+      "iconFile": "K27 TheOnryo Portrait.png"
+    },
+    {
+      "name": "Грязь",
+      "iconFile": "K28 TheDredge Portrait.png"
+    },
+    {
+      "name": "Кукловод",
+      "iconFile": "K29 TheMastermind Portrait.png"
+    },
+    {
+      "name": "Рыцарь",
+      "iconFile": "K30 TheKnight Portrait.png"
+    },
+    {
+      "name": "Торговка черепами",
+      "iconFile": "K31 TheSkullMerchant Portrait.png"
+    },
+    {
+      "name": "Сингулярность",
+      "iconFile": "K32 TheSingularity Portrait.png"
+    },
+    {
+      "name": "Ксеноморф",
+      "iconFile": "K33 TheXenomorph Portrait.png"
+    },
+    {
+      "name": "Хороший Парень",
+      "iconFile": "K34 TheGoodGuy Portrait.png"
+    },
+    {
+      "name": "Неведомое",
+      "iconFile": "K35 TheUnknown Portrait.png"
+    },
+    {
+      "name": "Лич",
+      "iconFile": "K36 TheLich Portrait.png"
+    },
+    {
+      "name": "Темный Властелин",
+      "iconFile": "K37 TheDarkLord Portrait.png"
+    },
+    {
+      "name": "Егерь",
+      "iconFile": "K38 TheHoundmaster Portrait.png"
+    },
+    {
+      "name": "Гуль",
+      "iconFile": "K39 TheGhoul Portrait.png"
+    },
+    {
+      "name": "Аниматроник",
+      "iconFile": "K40 TheAnimatronic Portrait.png"
+    },
+    {
+      "name": "Красу",
+      "iconFile": "K41 TheKrasue Portrait.png"
+    },
+    {
+      "name": "Первый",
+      "iconFile": "K42 TheFirst Portrait.png"
+    },
+    {
+      "name": "Слэшер",
+      "iconFile": "K43 TheSlasher Portrait.png"
+    },
+    {
+      "name": "Правосудие",
+      "iconFile": "K44 TheJudgment Portrait.png"
+    }
+  ],
+  "survivors": [
+    {
+      "name": "Дуайт Фэйрфилд",
+      "iconFile": "S01 DwightFairfield Portrait.png"
+    },
+    {
+      "name": "Мэг Томас",
+      "iconFile": "S02 MegThomas Portrait.png"
+    },
+    {
+      "name": "Клодетт Морель",
+      "iconFile": "S03 ClaudetteMorel Portrait.png"
+    },
+    {
+      "name": "Джейк Парк",
+      "iconFile": "S04 JakePark Portrait.png"
+    },
+    {
+      "name": "Нея Карлссон",
+      "iconFile": "S05 NeaKarlsson Portrait.png"
+    },
+    {
+      "name": "Лори Строуд",
+      "iconFile": "S06 LaurieStrode Portrait.png"
+    },
+    {
+      "name": "Эйс Висконти",
+      "iconFile": "S07 AceVisconti Portrait.png"
+    },
+    {
+      "name": "Уильям «Билл» Овербек",
+      "iconFile": "S08 BillOverbeck Portrait.png"
+    },
+    {
+      "name": "Фенг Мин",
+      "iconFile": "S09 FengMin Portrait.png"
+    },
+    {
+      "name": "Дэвид Кинг",
+      "iconFile": "S10 DavidKing Portrait.png"
+    },
+    {
+      "name": "Квентин Смит",
+      "iconFile": "S11 QuentinSmith Portrait.png"
+    },
+    {
+      "name": "Детектив Дэвид Тэпп",
+      "iconFile": "S12 DavidTapp Portrait.png"
+    },
+    {
+      "name": "Кейт Денсон",
+      "iconFile": "S13 KateDenson Portrait.png"
+    },
+    {
+      "name": "Адам Фрэнсис",
+      "iconFile": "S14 AdamFrancis Portrait.png"
+    },
+    {
+      "name": "Джеффри «Джефф» Йохансен",
+      "iconFile": "S15 JeffJohansen Portrait.png"
+    },
+    {
+      "name": "Джейн Ромеро",
+      "iconFile": "S16 JaneRomero Portrait.png"
+    },
+    {
+      "name": "Эшли Дж. Уильямс",
+      "iconFile": "S17 AshWilliams Portrait.png"
+    },
+    {
+      "name": "Нэнси Уилер",
+      "iconFile": "S18 NancyWheeler Portrait.png"
+    },
+    {
+      "name": "Стив Харрингтон",
+      "iconFile": "S19 SteveHarrington Portrait.png"
+    },
+    {
+      "name": "Юи Кимура",
+      "iconFile": "S20 YuiKimura Portrait.png"
+    },
+    {
+      "name": "Зарина Кассир",
+      "iconFile": "S21 ZarinaKassir Portrait.png"
+    },
+    {
+      "name": "Шерил Мейсон",
+      "iconFile": "S22 CherylMason Portrait.png"
+    },
+    {
+      "name": "Феликс Рихтер",
+      "iconFile": "S23 FelixRichter Portrait.png"
+    },
+    {
+      "name": "Элоди Ракото",
+      "iconFile": "S24 ElodieRakoto Portrait.png"
+    },
+    {
+      "name": "Юнчин Ли",
+      "iconFile": "S25 LeeYun-jin Portrait.png"
+    },
+    {
+      "name": "Джилл Валентайн",
+      "iconFile": "S26 JillValentine Portrait.png"
+    },
+    {
+      "name": "Леон Скотт Кеннеди",
+      "iconFile": "S27 LeonScottKennedy Portrait.png"
+    },
+    {
+      "name": "Микаэла Рид",
+      "iconFile": "S28 MikaelaReid Portrait.png"
+    },
+    {
+      "name": "Хонас Васкес",
+      "iconFile": "S29 JonahVasquez Portrait.png"
+    },
+    {
+      "name": "Ёити Асакава",
+      "iconFile": "S30 YoichiAsakawa Portrait.png"
+    },
+    {
+      "name": "Хэдди Каур",
+      "iconFile": "S31 HaddieKaur Portrait.png"
+    },
+    {
+      "name": "Ада Вонг",
+      "iconFile": "S32 AdaWong Portrait.png"
+    },
+    {
+      "name": "Ребекка Чемберс",
+      "iconFile": "S33 RebeccaChambers Portrait.png"
+    },
+    {
+      "name": "Витторио Тоскано",
+      "iconFile": "S34 VittorioToscano Portrait.png"
+    },
+    {
+      "name": "Талита Лира",
+      "iconFile": "S35 ThalitaLyra Portrait.png"
+    },
+    {
+      "name": "Ренато Лира",
+      "iconFile": "S36 RenatoLyra Portrait.png"
+    },
+    {
+      "name": "Габриэль Сома",
+      "iconFile": "S37 GabrielSoma Portrait.png"
+    },
+    {
+      "name": "Николас Кейдж",
+      "iconFile": "S38 NicolasCage Portrait.png"
+    },
+    {
+      "name": "Эллен Рипли",
+      "iconFile": "S39 EllenRipley Portrait.png"
+    },
+    {
+      "name": "Алан Уэйк",
+      "iconFile": "S40 AlanWake Portrait.png"
+    },
+    {
+      "name": "Сейбл Уорд",
+      "iconFile": "S41 SableWard Portrait.png"
+    },
+    {
+      "name": "Аэстри Язар и Бэрмар Ураз",
+      "iconFile": "S42 TheTroupe Portrait.png"
+    },
+    {
+      "name": "Лара Крофт",
+      "iconFile": "S43 LaraCroft Portrait.png"
+    },
+    {
+      "name": "Тревор Бельмонт",
+      "iconFile": "S44 TrevorBelmont Portrait.png"
+    },
+    {
+      "name": "Тори Кейн",
+      "iconFile": "S45 TaurieCain Portrait.png"
+    },
+    {
+      "name": "Орела Роуз",
+      "iconFile": "S46 OrelaRose Portrait.png"
+    },
+    {
+      "name": "Рик Граймс",
+      "iconFile": "S47 RickGrimes Portrait.png"
+    },
+    {
+      "name": "Мишон Граймс",
+      "iconFile": "S48 MichonneGrimes Portrait.png"
+    },
+    {
+      "name": "Ви Буньясак",
+      "iconFile": "S49 VeeBoonyasak Portrait.png"
+    },
+    {
+      "name": "Дастин Хендерсон",
+      "iconFile": "S50 DustinHenderson Portrait.png"
+    },
+    {
+      "name": "Одиннадцать",
+      "iconFile": "S51 Eleven Portrait.png"
+    },
+    {
+      "name": "Квон Тэён",
+      "iconFile": "S52 KwonTae-young Portrait.png"
+    },
+    {
+      "name": "Шейн Вигваас",
+      "iconFile": "S53 ShaneWiigwaas Portrait.png"
+    },
+    {
+      "name": "Аврора Стардоттер",
+      "iconFile": "S54 AuroraStardotter Portrait.png"
+    }
+  ],
+  "killerPerks": [
+    {
+      "name": "Зов Медсестры",
+      "iconFile": "IconPerks aNursesCalling.png"
+    },
+    {
+      "name": "Нетерпимость",
+      "iconFile": "IconPerks agitation.png"
+    },
+    {
+      "name": "Инстинкт чужого",
+      "iconFile": "IconPerks alienInstinct.png"
+    },
+    {
+      "name": "Оглушительный гром",
+      "iconFile": "IconPerks allShakingThunder.png"
+    },
+    {
+      "name": "Развитая внимательность",
+      "iconFile": "IconPerks awakenedAwareness.png"
+    },
+    {
+      "name": "Розыгрыш",
+      "iconFile": "IconPerks bamboozle.png"
+    },
+    {
+      "name": "Барбекю и чили",
+      "iconFile": "IconPerks barbecueAndChilli.png"
+    },
+    {
+      "name": "Батарейки в комплекте",
+      "iconFile": "IconPerks batteriesIncluded.png"
+    },
+    {
+      "name": "Хищный зверь",
+      "iconFile": "IconPerks beastOfPrey.png"
+    },
+    {
+      "name": "Тихий шорох",
+      "iconFile": "IconPerks bitterMurmur.png"
+    },
+    {
+      "name": "Отзвук крови",
+      "iconFile": "IconPerks bloodEcho.png"
+    },
+    {
+      "name": "Кровавый смотритель",
+      "iconFile": "IconPerks bloodWarden.png"
+    },
+    {
+      "name": "Ищейка",
+      "iconFile": "IconPerks bloodhound.png"
+    },
+    {
+      "name": "Зверская сила",
+      "iconFile": "IconPerks brutalStrength.png"
+    },
+    {
+      "name": "Соленое море",
+      "iconFile": "IconPerks callOfBrine.png"
+    },
+    {
+      "name": "Вмешательство скверны",
+      "iconFile": "IconPerks corruptIntervention.png"
+    },
+    {
+      "name": "Клоунофобия",
+      "iconFile": "IconPerks coulrophobia.png"
+    },
+    {
+      "name": "Добивание",
+      "iconFile": "IconPerks coupDeGrâce.png"
+    },
+    {
+      "name": "Жестокая изоляция",
+      "iconFile": "IconPerks cruelLimits.png"
+    },
+    {
+      "name": "Истребление слабых",
+      "iconFile": "IconPerks dyingLight.png"
+    },
+    {
+      "name": "Истребление слабых",
+      "iconFile": "IconPerks dyingLight.png"
+    },
+    {
+      "name": "Темное высокомерие",
+      "iconFile": "IconPerks darkArrogance.png"
+    },
+    {
+      "name": "Темная преданность",
+      "iconFile": "IconPerks darkDevotion.png"
+    },
+    {
+      "name": "Явление мрака",
+      "iconFile": "IconPerks darknessRevealed.png"
+    },
+    {
+      "name": "Аварийная кнопка",
+      "iconFile": "IconPerks deadMansSwitch.png"
+    },
+    {
+      "name": "Смертельные узы",
+      "iconFile": "IconPerks deathbound.png"
+    },
+    {
+      "name": "Охотник на оленей",
+      "iconFile": "IconPerks deerstalker.png"
+    },
+    {
+      "name": "Разлад",
+      "iconFile": "IconPerks discordance.png"
+    },
+    {
+      "name": "Растворение",
+      "iconFile": "IconPerks dissolution.png"
+    },
+    {
+      "name": "Сеющий страх",
+      "iconFile": "IconPerks distressing.png"
+    },
+    {
+      "name": "Владычество",
+      "iconFile": "IconPerks Dominance.png"
+    },
+    {
+      "name": "Драконья хватка",
+      "iconFile": "IconPerks dragonsGrip.png"
+    },
+    {
+      "name": "Стойкий",
+      "iconFile": "IconPerks enduring.png"
+    },
+    {
+      "name": "Подрыв",
+      "iconFile": "IconPerks eruption.png"
+    },
+    {
+      "name": "Яркое пламя",
+      "iconFile": "IconPerks fireUp.png"
+    },
+    {
+      "name": "Вынужденная нерешительность",
+      "iconFile": "IconPerks forcedHesitation.png"
+    },
+    {
+      "name": "Принудительная мера",
+      "iconFile": "IconPerks forcedPenance.png"
+    },
+    {
+      "name": "Переплетенные навсегда",
+      "iconFile": "T_UI_iconPerks_ForeverEntwined.png"
+    },
+    {
+      "name": "Гибель Франклина",
+      "iconFile": "IconPerks franklinsDemise.png"
+    },
+    {
+      "name": "Друзья до гроба",
+      "iconFile": "IconPerks friendsTilTheEnd.png"
+    },
+    {
+      "name": "Скрытная погоня",
+      "iconFile": "IconPerks furtiveChase.png"
+    },
+    {
+      "name": "Догонялки",
+      "iconFile": "IconPerks gameAfoot.png"
+    },
+    {
+      "name": "Знаток техники",
+      "iconFile": "IconPerks gearhead.png"
+    },
+    {
+      "name": "Генетические ограничения",
+      "iconFile": "IconPerks geneticLimits.png"
+    },
+    {
+      "name": "Мрачные объятья",
+      "iconFile": "IconPerks grimEmbrace.png"
+    },
+    {
+      "name": "Неполадки",
+      "iconFile": "IconPerks Haywire.png"
+    },
+    {
+      "name": "Требуются работники",
+      "iconFile": "IconPerks HelpWanted.png"
+    },
+    {
+      "name": "Порча: благоволение крови",
+      "iconFile": "IconPerks hexBloodFavour.png"
+    },
+    {
+      "name": "Порча: контроль толпы",
+      "iconFile": "IconPerks hexCrowdControl.png"
+    },
+    {
+      "name": "Порча: пожирание надежды",
+      "iconFile": "IconPerks hexDevourHope.png"
+    },
+    {
+      "name": "Порча: лик мрака",
+      "iconFile": "IconPerks hexFaceTheDarkness.png"
+    },
+    {
+      "name": "Порча: шут судьбы",
+      "iconFile": "IconPerks hexPlaything.png"
+    },
+    {
+      "name": "Порча: игрушка",
+      "iconFile": "IconPerks hexPlaything.png"
+    },
+    {
+      "name": "Порча: проклятая земля",
+      "iconFile": "IconPerks hexHauntedGround.png"
+    },
+    {
+      "name": "Порча: разум улья",
+      "iconFile": "IconsPerks HexHiveMind.png"
+    },
+    {
+      "name": "Порча: колыбельная охотницы",
+      "iconFile": "IconPerks hexHuntressLullaby.png"
+    },
+    {
+      "name": "Порча: никому не скрыться от смерти",
+      "iconFile": "IconPerks hexNoOneEscapesDeath.png"
+    },
+    {
+      "name": "Порча: только отчаяние",
+      "iconFile": "T_UI_iconPerks_NothingButMisery.png"
+    },
+    {
+      "name": "Порча: предвестие рока",
+      "iconFile": "IconPerks HexOvertureOfDoom.png"
+    },
+    {
+      "name": "Порча: пентименто",
+      "iconFile": "IconPerks hexPentimento.png"
+    },
+    {
+      "name": "Порча: кара",
+      "iconFile": "IconPerks hexRetribution.png"
+    },
+    {
+      "name": "Порча: погибель",
+      "iconFile": "IconPerks hexRuin.png"
+    },
+    {
+      "name": "Порча: третья печать",
+      "iconFile": "IconPerks hexTheThirdSeal.png"
+    },
+    {
+      "name": "Порча: охотничий азарт",
+      "iconFile": "IconPerks hexThrillOfTheHunt.png"
+    },
+    {
+      "name": "Порча: игра для двоих",
+      "iconFile": "IconPerks hexTwoCanPlay.png"
+    },
+    {
+      "name": "Порча: не-смерть",
+      "iconFile": "IconPerks hexUndying.png"
+    },
+    {
+      "name": "Порча: горькая участь",
+      "iconFile": "IconPerks HexWretchedFate.png"
+    },
+    {
+      "name": "Скопидом",
+      "iconFile": "IconPerks hoarder.png"
+    },
+    {
+      "name": "Свирепая гордыня",
+      "iconFile": "IconPerks hubris.png"
+    },
+    {
+      "name": "Алчность",
+      "iconFile": "IconPerks HumanGreed.png"
+    },
+    {
+      "name": "Истерия",
+      "iconFile": "IconPerks hysteria.png"
+    },
+    {
+      "name": "Чуткий слух",
+      "iconFile": "IconPerks imAllEars.png"
+    },
+    {
+      "name": "Заразительный ужас",
+      "iconFile": "IconPerks infectiousFright.png"
+    },
+    {
+      "name": "Коварство",
+      "iconFile": "IconPerks insidious.png"
+    },
+    {
+      "name": "Мертвая хватка",
+      "iconFile": "IconPerks ironGrasp.png"
+    },
+    {
+      "name": "Железная дева",
+      "iconFile": "IconPerks ironMaiden.png"
+    },
+    {
+      "name": "Пусть ждут",
+      "iconFile": "IconPerks saveTheBestForLast noLicense.png"
+    },
+    {
+      "name": "Догонялки",
+      "iconFile": "IconPerks saveTheBestForLast.png"
+    },
+    {
+      "name": "Нокаут",
+      "iconFile": "IconPerks knockOut.png"
+    },
+    {
+      "name": "Безжизненное касание",
+      "iconFile": "IconPerks languidTouch.png"
+    },
+    {
+      "name": "Преследователь-убийца",
+      "iconFile": "IconPerks lethalPursuer.png"
+    },
+    {
+      "name": "Рычаг влияния",
+      "iconFile": "IconPerks leverage.png"
+    },
+    {
+      "name": "Детище света",
+      "iconFile": "IconPerks lightborn.png"
+    },
+    {
+      "name": "Машинное обучение",
+      "iconFile": "IconPerks machineLearning.png"
+    },
+    {
+      "name": "Безумное упорство",
+      "iconFile": "IconPerks madGrit.png"
+    },
+    {
+      "name": "Выбор за тобой",
+      "iconFile": "IconPerks makeYourChoice.png"
+    },
+    {
+      "name": "Безжалостный шторм",
+      "iconFile": "IconPerks mercilessStorm.png"
+    },
+    {
+      "name": "Разрушитель разума",
+      "iconFile": "IconPerks mindbreaker.png"
+    },
+    {
+      "name": "Слежка и наказание",
+      "iconFile": "IconPerks monitorAndAbuse.png"
+    },
+    {
+      "name": "Возмездие",
+      "iconFile": "IconPerks nemesis.png"
+    },
+    {
+      "name": "Все средства хороши",
+      "iconFile": "IconPerks NoHoldsBarred.png"
+    },
+    {
+      "name": "Мертвая хватка",
+      "iconFile": "IconPerks deadlock.png"
+    },
+    {
+      "name": "Без пощады",
+      "iconFile": "IconPerks noQuarter.png"
+    },
+    {
+      "name": "Выхода нет",
+      "iconFile": "IconPerks noWayOut.png"
+    },
+    {
+      "name": "Все несвободны",
+      "iconFile": "T_UI_iconPerks_NoneAreFree.png"
+    },
+    {
+      "name": "Им не укрыться",
+      "iconFile": "IconPerks nowhereToHide.png"
+    },
+    {
+      "name": "Притеснение",
+      "iconFile": "IconPerks oppression.png"
+    },
+    {
+      "name": "Перегрузка",
+      "iconFile": "IconPerks overcharge.png"
+    },
+    {
+      "name": "Невыносимое присутствие",
+      "iconFile": "IconPerks overwhelmingPresence.png"
+    },
+    {
+      "name": "Фантомный страх",
+      "iconFile": "IconPerks PhantomFear.png"
+    },
+    {
+      "name": "Чертик из табакерки",
+      "iconFile": "IconPerks popGoesTheWeasel.png"
+    },
+    {
+      "name": "Хищник",
+      "iconFile": "IconPerks predator.png"
+    },
+    {
+      "name": "Ненависть",
+      "iconFile": "IconPerks rancor.png"
+    },
+    {
+      "name": "Быстрая жестокость",
+      "iconFile": "IconPerks rapidBrutality.png"
+    },
+    {
+      "name": "Голод",
+      "iconFile": "IconPerks Ravenous.png"
+    },
+    {
+      "name": "Помни меня",
+      "iconFile": "IconPerks rememberMe.png"
+    },
+    {
+      "name": "Секущий крюк: пучина ярости",
+      "iconFile": "IconPerks scourgeHookFloodsOfRage.png"
+    },
+    {
+      "name": "Секущий крюк: секрет палача",
+      "iconFile": "IconPerks scourgeHookHangmansTrick.png"
+    },
+    {
+      "name": "Секущий крюк: щербатый компас",
+      "iconFile": "IconPerks scourgeHookJaggedCompass.png"
+    },
+    {
+      "name": "Секущий крюк: чудовищный храм",
+      "iconFile": "IconPerks scourgeHookMonstrousShrine.png"
+    },
+    {
+      "name": "Секущий крюк: резонанс боли",
+      "iconFile": "IconPerks scourgeHookPainResonance.png"
+    },
+    {
+      "name": "Секущий крюк: сочащиеся раны",
+      "iconFile": "IconPerks scourgeHookWeepingWounds.png"
+    },
+    {
+      "name": "Секущий крюк: дар боли",
+      "iconFile": "IconPerks scourgeHookGiftOfPain.png"
+    },
+    {
+      "name": "Секретный проект",
+      "iconFile": "IconsPerks SecretProject.png"
+    },
+    {
+      "name": "Смотри, они бегут",
+      "iconFile": "IconPerks playWithYourFood.png"
+    },
+    {
+      "name": "Смотри, они бегут",
+      "iconFile": "IconPerks playWithYourFood.png"
+    },
+    {
+      "name": "Тлетворное касание",
+      "iconFile": "IconPerks septicTouch.png"
+    },
+    {
+      "name": "Детище тьмы",
+      "iconFile": "IconPerks shadowborn.png"
+    },
+    {
+      "name": "Разбитые надежды",
+      "iconFile": "IconPerks shatteredHope.png"
+    },
+    {
+      "name": "Небрежный мясник",
+      "iconFile": "IconPerks sloppyButcher.png"
+    },
+    {
+      "name": "Сумеречные шпионы",
+      "iconFile": "IconPerks spiesFromTheShadows.png"
+    },
+    {
+      "name": "Ярость духа",
+      "iconFile": "IconPerks spiritFury.png"
+    },
+    {
+      "name": "Фанатение",
+      "iconFile": "IconPerks starstruck.png"
+    },
+    {
+      "name": "Стридор",
+      "iconFile": "IconPerks stridor.png"
+    },
+    {
+      "name": "Лучшая анатомия",
+      "iconFile": "IconPerks superiorAnatomy.png"
+    },
+    {
+      "name": "Выброс",
+      "iconFile": "IconPerks surge.png"
+    },
+    {
+      "name": "Наблюдение",
+      "iconFile": "IconPerks surveillance.png"
+    },
+    {
+      "name": "Последний этап",
+      "iconFile": "IconPerks terminus.png"
+    },
+    {
+      "name": "Территориальный императив",
+      "iconFile": "IconPerks territorialImperative.png"
+    },
+    {
+      "name": "Танатофобия",
+      "iconFile": "IconPerks thanatophobia.png"
+    },
+    {
+      "name": "Пугающая тряска",
+      "iconFile": "IconPerks thrillingTremors.png"
+    },
+    {
+      "name": "Бац!",
+      "iconFile": "IconPerks thwack.png"
+    },
+    {
+      "name": "Умелец",
+      "iconFile": "IconPerks tinkerer.png"
+    },
+    {
+      "name": "Тропа терзаний",
+      "iconFile": "IconPerks trailOfTorment.png"
+    },
+    {
+      "name": "Перевести часы назад",
+      "iconFile": "IconsPerks TurnBackTheClock.png"
+    },
+    {
+      "name": "Свободное",
+      "iconFile": "IconPerks unbound.png"
+    },
+    {
+      "name": "Незавершенное",
+      "iconFile": "IconPerks undone.png"
+    },
+    {
+      "name": "Непредвиденное",
+      "iconFile": "IconPerks unforeseen.png"
+    },
+    {
+      "name": "Совершенное оружие",
+      "iconFile": "IconPerks ultimateWeapon.png"
+    },
+    {
+      "name": "Пугающее присутствие",
+      "iconFile": "IconPerks unnervingPresence.png"
+    },
+    {
+      "name": "Безжалостный",
+      "iconFile": "IconPerks unrelenting.png"
+    },
+    {
+      "name": "Блуждающий взгляд",
+      "iconFile": "IconPerks WanderingEye.png"
+    },
+    {
+      "name": "Связь с плетением",
+      "iconFile": "IconPerks weaveAttunement.png"
+    },
+    {
+      "name": "Шепоты",
+      "iconFile": "IconPerks whispers.png"
+    },
+    {
+      "name": "Тактика зансин",
+      "iconFile": "IconPerks zanshinTactics.png"
+    },
+    {
+      "name": "Порча: смертельный испуг",
+      "iconFile": "T UI iconsPerks ScaredToDeath.png"
+    },
+    {
+      "name": "Безмолвная тень",
+      "iconFile": "T UI iconsPerks SilentShadow.png"
+    },
+    {
+      "name": "Неистовство",
+      "iconFile": "T UI iconsPerks Rampage.png"
+    },
+    {
+      "name": "Порча: в твоей власти",
+      "iconFile": "T UI iconsPerks HexUnderYourThumb.png"
+    },
+    {
+      "name": "Небесный свидетель",
+      "iconFile": "T UI iconsPerks CelestialWitness.png"
+    },
+    {
+      "name": "Опустошение",
+      "iconFile": "T UI iconsPerks LayWaste.png"
+    }
+  ],
+  "survivorPerks": [
+    {
+      "name": "Место для нас",
+      "iconFile": "IconsPerks aPlaceForUs.png"
+    },
+    {
+      "name": "Туз в рукаве",
+      "iconFile": "IconPerks aceInTheHole.png"
+    },
+    {
+      "name": "Адреналин",
+      "iconFile": "IconPerks adrenaline.png"
+    },
+    {
+      "name": "Уход за больным",
+      "iconFile": "IconPerks aftercare.png"
+    },
+    {
+      "name": "Тревога",
+      "iconFile": "IconPerks alert.png"
+    },
+    {
+      "name": "Любыми средствами",
+      "iconFile": "IconPerks anyMeansNecessary.png"
+    },
+    {
+      "name": "Апокалиптическая смекалка",
+      "iconFile": "IconPerks apocalypticIngenuity.png"
+    },
+    {
+      "name": "Изучение",
+      "iconFile": "IconPerks appraisal.png"
+    },
+    {
+      "name": "Самоучка",
+      "iconFile": "IconPerks autodidact.png"
+    },
+    {
+      "name": "Нянька",
+      "iconFile": "IconPerks babysitter.png"
+    },
+    {
+      "name": "Запасной игрок",
+      "iconFile": "IconPerks backgroundPlayer.png"
+    },
+    {
+      "name": "Бада-бада-бум",
+      "iconFile": "IconsPerks BadaBadaBoom.png"
+    },
+    {
+      "name": "Ловкое приземление",
+      "iconFile": "IconPerks balancedLanding.png"
+    },
+    {
+      "name": "Вдохновение барда",
+      "iconFile": "IconPerks bardicInspiration.png"
+    },
+    {
+      "name": "Как новенький",
+      "iconFile": "IconPerks betterThanNew.png"
+    },
+    {
+      "name": "Лучше вместе",
+      "iconFile": "IconPerks betterTogether.png"
+    },
+    {
+      "name": "Стиснув зубы",
+      "iconFile": "IconPerks biteTheBullet.png"
+    },
+    {
+      "name": "Фугасная мина",
+      "iconFile": "IconPerks blastMine.png"
+    },
+    {
+      "name": "Кровавый договор",
+      "iconFile": "IconPerks bloodPact.png"
+    },
+    {
+      "name": "Выше головы",
+      "iconFile": "IconPerks bloodRush.png"
+    },
+    {
+      "name": "Через край",
+      "iconFile": "IconPerks boilOver.png"
+    },
+    {
+      "name": "Дар: круг исцеления",
+      "iconFile": "IconPerks boonCircleOfHealing.png"
+    },
+    {
+      "name": "Дар: теория мрака",
+      "iconFile": "IconPerks boonDarkTheory.png"
+    },
+    {
+      "name": "Дар: экспонента",
+      "iconFile": "IconPerks boonExponential.png"
+    },
+    {
+      "name": "Дар: освещение",
+      "iconFile": "IconPerks boonIllumination.png"
+    },
+    {
+      "name": "Дар: уход в тень",
+      "iconFile": "IconPerks boonShadowStep.png"
+    },
+    {
+      "name": "Связь",
+      "iconFile": "IconPerks bond.png"
+    },
+    {
+      "name": "Одолженное время",
+      "iconFile": "IconPerks borrowedTime.png"
+    },
+    {
+      "name": "Познания в ботанике",
+      "iconFile": "IconPerks botanyKnowledge.png"
+    },
+    {
+      "name": "Сковывающая одержимость",
+      "iconFile": "IconPerks objectOfObsession.png"
+    },
+    {
+      "name": "Сковывающая одержимость",
+      "iconFile": "IconPerks objectOfObsession.png"
+    },
+    {
+      "name": "Поломка",
+      "iconFile": "IconPerks breakdown.png"
+    },
+    {
+      "name": "Форсаж",
+      "iconFile": "IconPerks breakout.png"
+    },
+    {
+      "name": "Пристегнись",
+      "iconFile": "IconPerks buckleUp.png"
+    },
+    {
+      "name": "Строим на века",
+      "iconFile": "IconPerks builtToLast.png"
+    },
+    {
+      "name": "Спокойствие духа",
+      "iconFile": "IconPerks calmSpirit.png"
+    },
+    {
+      "name": "Товарищество",
+      "iconFile": "IconPerks camaraderie.png"
+    },
+    {
+      "name": "Воин света",
+      "iconFile": "IconPerks championOfLight.png"
+    },
+    {
+      "name": "Изменение плана",
+      "iconFile": "IconsPerks ChangeOfPlan.png"
+    },
+    {
+      "name": "Химическая ловушка",
+      "iconFile": "IconPerks chemicalTrap.png"
+    },
+    {
+      "name": "Эй, я здесь!",
+      "iconFile": "IconPerks comeAndGetMe.png"
+    },
+    {
+      "name": "Убежденность",
+      "iconFile": "IconPerks conviction.png"
+    },
+    {
+      "name": "Корректировка",
+      "iconFile": "IconPerks correctiveAction.png"
+    },
+    {
+      "name": "Противодействие",
+      "iconFile": "IconPerks counterforce.png"
+    },
+    {
+      "name": "Ясновидение",
+      "iconFile": "IconPerks clairvoyance.png"
+    },
+    {
+      "name": "С чистого листа",
+      "iconFile": "IconPerks cleanBreak.png"
+    },
+    {
+      "name": "На волю",
+      "iconFile": "IconPerks cutLoose.png"
+    },
+    {
+      "name": "Потанцуй со мной",
+      "iconFile": "IconPerks danceWithMe.png"
+    },
+    {
+      "name": "Темное чувство",
+      "iconFile": "IconPerks darkSense.png"
+    },
+    {
+      "name": "Крепкий орешек",
+      "iconFile": "IconPerks deadHard.png"
+    },
+    {
+      "name": "Дедлайн",
+      "iconFile": "IconPerks deadline.png"
+    },
+    {
+      "name": "Уловка",
+      "iconFile": "IconPerks deception.png"
+    },
+    {
+      "name": "Дежавю",
+      "iconFile": "IconPerks dejaVu.png"
+    },
+    {
+      "name": "Освобождение",
+      "iconFile": "IconPerks deliverance.png"
+    },
+    {
+      "name": "Отчаянные меры",
+      "iconFile": "IconPerks desperateMeasures.png"
+    },
+    {
+      "name": "Детективное чутье",
+      "iconFile": "IconPerks detectivesHunch.png"
+    },
+    {
+      "name": "Искажение",
+      "iconFile": "IconPerks distortion.png"
+    },
+    {
+      "name": "Диверсия",
+      "iconFile": "IconPerks diversion.png"
+    },
+    {
+      "name": "Не навреди",
+      "iconFile": "T_UI_iconsPerks_DoNoHarm.png"
+    },
+    {
+      "name": "До последнего",
+      "iconFile": "IconPerks soleSurvivor noLicense.png"
+    },
+    {
+      "name": "До последнего",
+      "iconFile": "IconPerks soleSurvivor.png"
+    },
+    {
+      "name": "Драматургия",
+      "iconFile": "IconPerks dramaturgy.png"
+    },
+    {
+      "name": "Врачебный долг",
+      "iconFile": "T_UI_iconsPerks_DutyOfCare.png"
+    },
+    {
+      "name": "Эмпатическая связь",
+      "iconFile": "IconPerks empathicConnection.png"
+    },
+    {
+      "name": "Сострадание",
+      "iconFile": "IconPerks empathy.png"
+    },
+    {
+      "name": "Глаза Бельмонта",
+      "iconFile": "IconPerks EyesOfBelmont.png"
+    },
+    {
+      "name": "Восприятие экстрасенса",
+      "iconFile": "IconsPerks ExtrasensoryPerception.png"
+    },
+    {
+      "name": "Ликование",
+      "iconFile": "IconPerks Exultation.png"
+    },
+    {
+      "name": "За чужой счет",
+      "iconFile": "IconPerks fastTrack.png"
+    },
+    {
+      "name": "Сноровка",
+      "iconFile": "IconPerks finesse.png"
+    },
+    {
+      "name": "Фиксация",
+      "iconFile": "IconPerks fixated.png"
+    },
+    {
+      "name": "На пять шагов впереди",
+      "iconFile": "IconsPerks FiveMovesAhead.png"
+    },
+    {
+      "name": "Световая граната",
+      "iconFile": "IconPerks flashbang.png"
+    },
+    {
+      "name": "Раскачка",
+      "iconFile": "IconPerks flip-Flop.png"
+    },
+    {
+      "name": "Состояние потока",
+      "iconFile": "IconsPerks FlowState.png"
+    },
+    {
+      "name": "Умудренный туманом",
+      "iconFile": "IconPerks fogwise.png"
+    },
+    {
+      "name": "Ради людей",
+      "iconFile": "IconPerks forThePeople.png"
+    },
+    {
+      "name": "Дружеское состязание",
+      "iconFile": "IconPerks friendlyCompetition.png"
+    },
+    {
+      "name": "Записки о призраке",
+      "iconFile": "IconPerks GhostNotes.png"
+    },
+    {
+      "name": "Закалка",
+      "iconFile": "IconPerks hardened.png"
+    },
+    {
+      "name": "Напролом",
+      "iconFile": "IconPerks headOn.png"
+    },
+    {
+      "name": "Надежда",
+      "iconFile": "IconPerks hope.png"
+    },
+    {
+      "name": "Полная сосредоточенность",
+      "iconFile": "IconPerks hyperfocus.png"
+    },
+    {
+      "name": "Собранность",
+      "iconFile": "IconPerks innerFocus.png"
+    },
+    {
+      "name": "Внутренняя сила",
+      "iconFile": "IconPerks innerStrength.png"
+    },
+    {
+      "name": "Чары: предательские вороны",
+      "iconFile": "IconPerks invocationTreacherousCrows.png"
+    },
+    {
+      "name": "Чары: пауки-прядильщики",
+      "iconFile": "IconPerks invocationWeavingSpiders.png"
+    },
+    {
+      "name": "Железная воля",
+      "iconFile": "IconPerks ironWill.png"
+    },
+    {
+      "name": "Кровные узы",
+      "iconFile": "IconPerks kindred.png"
+    },
+    {
+      "name": "Последний рубеж",
+      "iconFile": "IconPerks lastStand.png"
+    },
+    {
+      "name": "Лидер",
+      "iconFile": "IconPerks leader.png"
+    },
+    {
+      "name": "Оставленный Позади",
+      "iconFile": "IconPerks leftBehind.png"
+    },
+    {
+      "name": "Легкоступ",
+      "iconFile": "IconPerks light-Footed.png"
+    },
+    {
+      "name": "Легковес",
+      "iconFile": "IconPerks lightweight.png"
+    },
+    {
+      "name": "Гибкость",
+      "iconFile": "IconPerks lithe.png"
+    },
+    {
+      "name": "Ниже травы",
+      "iconFile": "IconPerks lowProfile.png"
+    },
+    {
+      "name": "Везение",
+      "iconFile": "IconPerks luckyBreak.png"
+    },
+    {
+      "name": "Счастливая звезда",
+      "iconFile": "IconPerks luckyStar.png"
+    },
+    {
+      "name": "Призвание",
+      "iconFile": "IconPerks madeForThis.png"
+    },
+    {
+      "name": "Проверка на прочность",
+      "iconFile": "IconPerks mettleOfMan.png"
+    },
+    {
+      "name": "Зеркальная иллюзия",
+      "iconFile": "IconPerks mirroredIllusion.png"
+    },
+    {
+      "name": "Момент славы",
+      "iconFile": "IconPerks MomentOfGlory.png"
+    },
+    {
+      "name": "Без сожаления",
+      "iconFile": "IconPerks noMither.png"
+    },
+    {
+      "name": "Никто не остался позади",
+      "iconFile": "IconPerks noOneLeftBehind.png"
+    },
+    {
+      "name": "Без огласки",
+      "iconFile": "IconPerks offTheRecord.png"
+    },
+    {
+      "name": "Раз, два, три, четыре!",
+      "iconFile": "IconPerks OneTwoThreeFour.png"
+    },
+    {
+      "name": "Игра в открытую",
+      "iconFile": "IconPerks open-Handed.png"
+    },
+    {
+      "name": "Преодоление",
+      "iconFile": "IconPerks overcome.png"
+    },
+    {
+      "name": "Усердие",
+      "iconFile": "IconPerks overzealous.png"
+    },
+    {
+      "name": "Родительская забота",
+      "iconFile": "IconPerks parentalGuidance.png"
+    },
+    {
+      "name": "Аптекарь",
+      "iconFile": "IconPerks pharmacy.png"
+    },
+    {
+      "name": "Вот это поворот",
+      "iconFile": "IconPerks plotTwist.png"
+    },
+    {
+      "name": "Мародерское чутье",
+      "iconFile": "IconPerks plunderersInstinct.png"
+    },
+    {
+      "name": "Равновесие",
+      "iconFile": "IconPerks poised.png"
+    },
+    {
+      "name": "Потенциальная энергия",
+      "iconFile": "IconPerks potentialEnergy.png"
+    },
+    {
+      "name": "Отчаянная борьба",
+      "iconFile": "IconPerks powerStruggle.png"
+    },
+    {
+      "name": "Предчувствие",
+      "iconFile": "IconPerks premonition.png"
+    },
+    {
+      "name": "Прояви себя",
+      "iconFile": "IconPerks proveThyself.png"
+    },
+    {
+      "name": "Быстрый и тихий",
+      "iconFile": "IconPerks quickAndQuiet.png"
+    },
+    {
+      "name": "Быстрый гамбит",
+      "iconFile": "IconPerks quickGambit.png"
+    },
+    {
+      "name": "Быстрое реагирование",
+      "iconFile": "T_UI_iconsPerks_RapidResponse.png"
+    },
+    {
+      "name": "Поспешное лечение",
+      "iconFile": "IconPerks reactiveHealing.png"
+    },
+    {
+      "name": "Ободрение",
+      "iconFile": "IconPerks reassurance.png"
+    },
+    {
+      "name": "Обман во благо",
+      "iconFile": "IconPerks redHerring.png"
+    },
+    {
+      "name": "Скрытый союз",
+      "iconFile": "IconPerks repressedAlliance.png"
+    },
+    {
+      "name": "Остаточное проявление",
+      "iconFile": "IconPerks residualManifest.png"
+    },
+    {
+      "name": "Устойчивость",
+      "iconFile": "IconPerks resilience.png"
+    },
+    {
+      "name": "Поправка",
+      "iconFile": "IconPerks resurgence.png"
+    },
+    {
+      "name": "Жизнь в дороге",
+      "iconFile": "IconPerks RoadLife.png"
+    },
+    {
+      "name": "Дух новичка",
+      "iconFile": "IconPerks rookieSpirit.png"
+    },
+    {
+      "name": "Крушитель",
+      "iconFile": "IconPerks saboteur.png"
+    },
+    {
+      "name": "Утилизатор",
+      "iconFile": "IconPerks scavenger.png"
+    },
+    {
+      "name": "Партнер по сцене",
+      "iconFile": "IconPerks scenePartner.png"
+    },
+    {
+      "name": "Второе дыхание",
+      "iconFile": "IconPerks secondWind.png"
+    },
+    {
+      "name": "Сам себе доктор",
+      "iconFile": "IconPerks self-Care.png"
+    },
+    {
+      "name": "Самосохранение",
+      "iconFile": "IconPerks self-Preservation.png"
+    },
+    {
+      "name": "Бремя на себя",
+      "iconFile": "IconPerks shoulderTheBurden.png"
+    },
+    {
+      "name": "Скользкое мясо",
+      "iconFile": "IconPerks slipperyMeat.png"
+    },
+    {
+      "name": "Мелкая дичь",
+      "iconFile": "IconPerks smallGame.png"
+    },
+    {
+      "name": "Ударный забег",
+      "iconFile": "IconPerks smashHit.png"
+    },
+    {
+      "name": "Солидарность",
+      "iconFile": "IconPerks solidarity.png"
+    },
+    {
+      "name": "Оберег души",
+      "iconFile": "IconPerks soulGuard.png"
+    },
+    {
+      "name": "Специалист",
+      "iconFile": "IconPerks specialist.png"
+    },
+    {
+      "name": "Мурашки по спине",
+      "iconFile": "IconPerks spineChill.png"
+    },
+    {
+      "name": "Спринтер",
+      "iconFile": "IconPerks sprintBurst.png"
+    },
+    {
+      "name": "Выслеживание подозреваемого",
+      "iconFile": "IconPerks stakeOut.png"
+    },
+    {
+      "name": "Замри и увидишь",
+      "iconFile": "IconPerks stillSight.png"
+    },
+    {
+      "name": "Уроки улиц",
+      "iconFile": "IconPerks streetwise.png"
+    },
+    {
+      "name": "Сила во мраке",
+      "iconFile": "IconPerks strengthInShadows.png"
+    },
+    {
+      "name": "Командная работа: общая скрытность",
+      "iconFile": "IconPerks teamworkCollectiveStealth.png"
+    },
+    {
+      "name": "Командная работа: полная схема",
+      "iconFile": "IconsPerks TeamworkFullCircuit.png"
+    },
+    {
+      "name": "Командная работа: быстрая пара",
+      "iconFile": "IconPerks teamworkPowerOfTwo.png"
+    },
+    {
+      "name": "Командная работа: приглушение",
+      "iconFile": "IconsPerks TeamworkSoftSpoken.png"
+    },
+    {
+      "name": "Командная работа: скромная победа",
+      "iconFile": "IconPerks teamworkThrowDown.png"
+    },
+    {
+      "name": "Командная работа: собраться с силами",
+      "iconFile": "IconPerks teamworkToughenUp.png"
+    },
+    {
+      "name": "Техник",
+      "iconFile": "IconPerks technician.png"
+    },
+    {
+      "name": "Выдержка",
+      "iconFile": "IconPerks tenacity.png"
+    },
+    {
+      "name": "Этому не бывать",
+      "iconFile": "IconPerks thisIsNotHappening.png"
+    },
+    {
+      "name": "Ремонтник",
+      "iconFile": "IconPerks troubleshooter.png"
+    },
+    {
+      "name": "Несокрушимый",
+      "iconFile": "IconPerks unbreakable.png"
+    },
+    {
+      "name": "Повысить ставки",
+      "iconFile": "IconPerks upTheAnte.png"
+    },
+    {
+      "name": "Городской бег",
+      "iconFile": "IconPerks urbanEvasion.png"
+    },
+    {
+      "name": "Бессонница",
+      "iconFile": "IconPerks vigil.png"
+    },
+    {
+      "name": "Визионер",
+      "iconFile": "IconPerks visionary.png"
+    },
+    {
+      "name": "Проснись",
+      "iconFile": "IconPerks wakeUp.png"
+    },
+    {
+      "name": "Мы тебя видим",
+      "iconFile": "IconsPerks WeSeeYou.png"
+    },
+    {
+      "name": "Мы справимся",
+      "iconFile": "IconPerks wellMakeIt.png"
+    },
+    {
+      "name": "Мы будем жить вечно",
+      "iconFile": "IconPerks wereGonnaLiveForever.png"
+    },
+    {
+      "name": "Дерзость",
+      "iconFile": "IconPerks wicked.png"
+    },
+    {
+      "name": "Воля к жизни",
+      "iconFile": "IconPerks decisiveStrike.png"
+    },
+    {
+      "name": "Воля к жизни",
+      "iconFile": "IconPerks decisiveStrike.png"
+    },
+    {
+      "name": "Уникальная возможность",
+      "iconFile": "IconPerks windowsOfOpportunity.png"
+    },
+    {
+      "name": "Жучок",
+      "iconFile": "IconPerks wiretap.png"
+    },
+    {
+      "name": "Полный газ!",
+      "iconFile": "T UI iconsPerks WideOpenThrottle.png"
+    },
+    {
+      "name": "Оказание помощи",
+      "iconFile": "T UI iconsPerks LendaHand.png"
+    },
+    {
+      "name": "Перекрестный допрос",
+      "iconFile": "T UI iconsPerks CrossExamination.png"
+    },
+    {
+      "name": "Плоды трудов",
+      "iconFile": "T UI iconsPerks FruitsOfYourLabor.png"
+    },
+    {
+      "name": "Зов на помощь",
+      "iconFile": "T UI iconsPerks SalvationsCry.png"
+    },
+    {
+      "name": "Дар: непоколебимость",
+      "iconFile": "T UI iconsPerks BoonSteadfast.png"
+    }
+  ]
+}

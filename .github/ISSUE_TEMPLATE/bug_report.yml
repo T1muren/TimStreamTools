@@ -1,0 +1,36 @@
+name: Сообщить об ошибке
+description: Ошибка Tim Stream Tools или интеграции с OBS
+title: "[Ошибка] "
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Что произошло?
+      description: Опишите ожидаемое и фактическое поведение.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия Tim Stream Tools
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: obs
+    attributes:
+      label: Версия OBS
+      placeholder: 32.0.2
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить ошибку?
+      placeholder: Перечислите действия по порядку.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Дополнительная информация
+      description: Скриншоты и журналы без паролей, токенов и личных данных.

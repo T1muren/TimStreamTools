@@ -1,0 +1,49 @@
+name: Build portable app
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 9.0.x
+
+      - name: Restore
+        run: dotnet restore TimStreamTools.csproj -r win-x64
+
+      - name: Install Inno Setup
+        shell: pwsh
+        run: choco install innosetup --yes --no-progress
+
+      - name: Build Windows installer
+        shell: pwsh
+        run: ./installer/Build-PublicInstaller.ps1 -PayloadDirectory "$PWD/artifacts/Tim-Stream-Tools" -CompilerPath "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
+
+      - name: Upload portable app
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tim-Stream-Tools-win-x64
+          path: artifacts/Tim-Stream-Tools/
+          if-no-files-found: error
+
+      - name: Upload Windows installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tim-Stream-Tools-Setup
+          path: installer-output/*.exe
+          if-no-files-found: error
+          retention-days: 1
