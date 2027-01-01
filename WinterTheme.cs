@@ -16,8 +16,8 @@ internal static class WinterTheme
 
     public static void Initialize()
     {
-        var winter = false;
-        try { winter = File.ReadAllText(Preference).Trim() == "winter"; }
+        var winter = true;
+        try { winter = !File.ReadAllText(Preference).Trim().Equals("classic", StringComparison.OrdinalIgnoreCase); }
         catch (IOException) { }
         catch (UnauthorizedAccessException) { }
         Apply(winter);
