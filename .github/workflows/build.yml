@@ -34,14 +34,14 @@ jobs:
         run: ./installer/Build-PublicInstaller.ps1 -PayloadDirectory "$PWD/artifacts/Tim-Stream-Tools" -CompilerPath "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
 
       - name: Upload portable app
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Tim-Stream-Tools-win-x64
           path: artifacts/Tim-Stream-Tools/
           if-no-files-found: error
 
       - name: Upload Windows installer
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Tim-Stream-Tools-Setup
           path: installer-output/*.exe
