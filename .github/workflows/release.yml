@@ -24,15 +24,23 @@ jobs:
       - name: Restore
         run: dotnet restore TimStreamTools.csproj -r win-x64
 
-      - name: Publish portable win-x64
-        run: ./installer/Build-PublicInstaller.ps1 -PayloadDirectory "$PWD/artifacts/Tim-Stream-Tools"
+      - name: Install Inno Setup
+        run: choco install innosetup --yes --no-progress
+
+      - name: Build verified portable app and Windows installer
+        shell: pwsh
+        run: ./installer/Build-PublicInstaller.ps1 -PayloadDirectory "$PWD/artifacts/Tim-Stream-Tools" -CompilerPath "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe"
 
       - name: Create ZIP and checksums
         shell: pwsh
         run: |
           Compress-Archive -Path artifacts/Tim-Stream-Tools/* -DestinationPath artifacts/Tim-Stream-Tools-win-x64.zip
-          $hash = (Get-FileHash artifacts/Tim-Stream-Tools-win-x64.zip -Algorithm SHA256).Hash.ToLowerInvariant()
-          "$hash  Tim-Stream-Tools-win-x64.zip" | Set-Content artifacts/SHA256SUMS.txt -Encoding utf8
+          $setup = @(Get-ChildItem installer-output/*.exe)
+          if ($setup.Count -ne 1) { throw 'Expected one installer' }
+          Copy-Item -LiteralPath $setup[0].FullName -Destination artifacts/Tim-Stream-Tools-Setup.exe
+          Get-FileHash -Path artifacts/Tim-Stream-Tools-win-x64.zip,artifacts/Tim-Stream-Tools-Setup.exe -Algorithm SHA256 |
+            ForEach-Object { "$($_.Hash.ToLowerInvariant())  $(Split-Path $_.Path -Leaf)" } |
+            Set-Content artifacts/SHA256SUMS.txt -Encoding utf8
 
       - name: Create GitHub release
         shell: pwsh
@@ -40,7 +48,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: >-
           gh release create "$env:GITHUB_REF_NAME"
+          --verify-tag
+          artifacts/Tim-Stream-Tools-Setup.exe
           artifacts/Tim-Stream-Tools-win-x64.zip
           artifacts/SHA256SUMS.txt
           --title "Tim Stream Tools $env:GITHUB_REF_NAME"
-          --generate-notes
+          --notes "Зимняя версия для Windows x64. Для установки скачайте Tim-Stream-Tools-Setup.exe. Для запуска без установки распакуйте Tim-Stream-Tools-win-x64.zip и откройте Tim Stream Tools.exe."
